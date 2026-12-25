@@ -1,0 +1,73 @@
+{
+  "experiment": "EXP-003",
+  "eingabe": {
+    "euclid": {
+      "datei": "EXP-003-Euclid.csv",
+      "bytes": 4000099,
+      "sha256": "66a4aa640798a3c12a964ddb46edc08aced0810f774d66f262e3ba933a72d4e4"
+    },
+    "desi": {
+      "datei": "EXP-003-DESI.csv",
+      "bytes": 12842943,
+      "sha256": "e84f7b59ec49450b93d1566e67b5f8ea5a661a64f8d07fcc7c180e713468c8f5"
+    }
+  },
+  "euclid_zeilen": 45455,
+  "euclid_quellen_z_groesser_3": 45455,
+  "desi_zeilen": 130886,
+  "desi_verlaesslich": 119302,
+  "desi_im_feld": {
+    "galaxien": 41907,
+    "quasare": 2780,
+    "sterne": 30427
+  },
+  "treffer": {
+    "gesamt": 24,
+    "galaxien": 15,
+    "quasare": 6,
+    "sterne": 3
+  },
+  "erwartete_zufallstreffer": 11.8,
+  "galaxien_wahres_z_unter_2": 15,
+  "wirklich_fern_z_ueber_2_5": {
+    "galaxien": 0,
+    "quasare": 6
+  },
+  "fehlgeschaetzt_median_wahres_z": 0.9,
+  "fehlgeschaetzt_prozent_auf_kantenlinie": 20.0,
+  "kantenlinie_bei_zufaelliger_paarung_prozent": 13.5,
+  "fehlgeschaetzt_prozent_90_intervall_enthaelt_wahres_z": 26.7,
+  "rate_nach_wahrem_z": {
+    "kanten": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0,
+      1.2,
+      1.4,
+      1.6
+    ],
+    "desi_galaxien_im_feld": [
+      8238,
+      10317,
+      3044,
+      4404,
+      7438,
+      4125,
+      2632,
+      1404
+    ],
+    "davon_bei_z_groesser_3_eingeordnet": [
+      1,
+      2,
+      0,
+      2,
+      5,
+      3,
+      1,
+      1
+    ]
+  }
+}

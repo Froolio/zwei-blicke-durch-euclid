@@ -1,0 +1,379 @@
+{
+  "experiment": "EXP-005",
+  "art": "explorativ",
+  "eingabe": {
+    "euclid": {
+      "datei": "EXP-003-Euclid.csv",
+      "bytes": 4000099,
+      "sha256": "66a4aa640798a3c12a964ddb46edc08aced0810f774d66f262e3ba933a72d4e4"
+    },
+    "desi": {
+      "datei": "EXP-003-DESI.csv",
+      "bytes": 12842943,
+      "sha256": "e84f7b59ec49450b93d1566e67b5f8ea5a661a64f8d07fcc7c180e713468c8f5"
+    },
+    "gaia": {
+      "datei": "gaia_hell.csv",
+      "bytes": 110208,
+      "sha256": "b57d2f878b596866872eb930aee8195879d07fb94e3ee1702c3b30069d0a22a3"
+    }
+  },
+  "zufallstreffer": {
+    "treffer": 24,
+    "erwartet_verschoben_30": 11.8,
+    "abstand_median_bogensek": 0.1,
+    "abstand_ueber_0_25": 4,
+    "doppelt_getroffene_euclid_quellen": 1
+  },
+  "fehlschaetzungen": {
+    "anzahl": 15,
+    "in_spitze": 7,
+    "erwartet_in_spitze": 1.81,
+    "p_wert_mindestens_so_viele": 0.00099,
+    "wahres_z_in_spitze": [
+      0.35,
+      0.61,
+      0.74,
+      0.9,
+      0.95,
+      0.99,
+      1.2
+    ],
+    "verhaeltnis_1plusz": {
+      "median": 2.66,
+      "min": 1.89,
+      "max": 3.49,
+      "werte": [
+        1.89,
+        2.0,
+        2.1,
+        2.33,
+        2.37,
+        2.38,
+        2.44,
+        2.66,
+        2.66,
+        2.72,
+        2.92,
+        2.96,
+        3.15,
+        3.44,
+        3.49
+      ]
+    }
+  },
+  "spitze": {
+    "bereich": [
+      3.6,
+      3.69
+    ],
+    "in_spitze": 5490,
+    "erwartet_ohne_spitze": 2052,
+    "ueberschuss": 3438,
+    "intervallbreite_median_spitze": 0.18,
+    "intervallbreite_median_rest": 0.56,
+    "mehrdeutig_spitze": 0.217,
+    "mehrdeutig_rest": 0.333
+  },
+  "desi_sterne_haelften": {
+    "ringe_bogensek": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "west_ra_unter_269_5": {
+      "sterne": 14062,
+      "verhaeltnis": [
+        17.3,
+        25.8,
+        17.4,
+        6.0
+      ]
+    },
+    "ost_ra_ab_269_5": {
+      "sterne": 16365,
+      "verhaeltnis": [
+        16.1,
+        26.2,
+        18.4,
+        5.1
+      ]
+    }
+  },
+  "klumpen": {
+    "verkettung_bogensek": 10.0,
+    "mindestgroesse": 5,
+    "anteil_mit_2_nachbarn": 0.2259,
+    "erwartet_ohne_haeufung": 0.001,
+    "klumpen": 695,
+    "quellen_in_klumpen": 6445,
+    "groesster": 62,
+    "z_verteilung_prozent_kanten": [
+      3,
+      3.5,
+      4,
+      4.75,
+      6
+    ],
+    "z_verteilung_klumpen": [
+      9.8,
+      17.3,
+      67.9,
+      5.0
+    ],
+    "z_verteilung_uebrige": [
+      29.3,
+      31.7,
+      32.2,
+      6.8
+    ],
+    "mehrdeutig_klumpen": 0.106,
+    "haufen_test": {
+      "klumpen_mit_3_desi_galaxien_90": [
+        321,
+        87
+      ],
+      "zufallsorte": [
+        323,
+        82
+      ],
+      "bedeutung": "[Anzahl Orte mit >= 3 DESI-Galaxien, davon >= 3 mit gleichem z]"
+    }
+  },
+  "gaia_sterne": {
+    "sterne_g_unter_12": 2700,
+    "quellen_im_auswertekreis": 45455,
+    "profil_ringe_bogensek": [
+      0,
+      5,
+      10,
+      20,
+      30,
+      45,
+      60,
+      90,
+      120,
+      180,
+      240,
+      300
+    ],
+    "profile": {
+      "G_0_bis_9": {
+        "sterne": 197,
+        "quellen": [
+          0,
+          0,
+          0,
+          0,
+          105,
+          511,
+          1148,
+          1564,
+          2760,
+          2154,
+          1531
+        ],
+        "vergleich": [
+          3.0,
+          3.8,
+          12.8,
+          24.0,
+          56.5,
+          79.2,
+          221.5,
+          292.0,
+          819.0,
+          1133.2,
+          1429.2
+        ],
+        "verhaeltnis": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.86,
+          6.45,
+          5.18,
+          5.36,
+          3.37,
+          1.9,
+          1.07
+        ]
+      },
+      "G_9_bis_10": {
+        "sterne": 276,
+        "quellen": [
+          0,
+          0,
+          0,
+          41,
+          425,
+          414,
+          844,
+          919,
+          1853,
+          1955,
+          2127
+        ],
+        "vergleich": [
+          0.8,
+          4.5,
+          20.8,
+          34.8,
+          72.0,
+          111.5,
+          309.8,
+          429.5,
+          1180.0,
+          1751.5,
+          2208.8
+        ],
+        "verhaeltnis": [
+          0.0,
+          0.0,
+          0.0,
+          1.18,
+          5.9,
+          3.71,
+          2.72,
+          2.14,
+          1.57,
+          1.12,
+          0.96
+        ]
+      },
+      "G_10_bis_11": {
+        "sterne": 641,
+        "quellen": [
+          0,
+          0,
+          18,
+          383,
+          551,
+          379,
+          893,
+          1071,
+          2781,
+          3763,
+          5043
+        ],
+        "vergleich": [
+          6.0,
+          12.8,
+          44.5,
+          81.8,
+          156.2,
+          233.8,
+          676.2,
+          918.5,
+          2696.0,
+          3713.8,
+          5045.8
+        ],
+        "verhaeltnis": [
+          0.0,
+          0.0,
+          0.4,
+          4.69,
+          3.53,
+          1.62,
+          1.32,
+          1.17,
+          1.03,
+          1.01,
+          1.0
+        ]
+      },
+      "G_11_bis_12": {
+        "sterne": 1297,
+        "quellen": [
+          0,
+          0,
+          207,
+          585,
+          612,
+          670,
+          1692,
+          2147,
+          5984,
+          7926,
+          10198
+        ],
+        "vergleich": [
+          8.8,
+          18.5,
+          107.2,
+          173.0,
+          374.0,
+          484.8,
+          1435.2,
+          1981.5,
+          5808.0,
+          8048.5,
+          10394.8
+        ],
+        "verhaeltnis": [
+          0.0,
+          0.0,
+          1.93,
+          3.38,
+          1.64,
+          1.38,
+          1.18,
+          1.08,
+          1.03,
+          0.98,
+          0.98
+        ]
+      }
+    },
+    "zonen_radien": {
+      "G_0_bis_9": 300,
+      "G_9_bis_10": 180,
+      "G_10_bis_11": 90,
+      "G_11_bis_12": 45
+    },
+    "zone_beobachtet": 15592,
+    "zone_erwartet": 7330,
+    "zone_ueberschuss": 8262,
+    "desi_10_beobachtet": 6818,
+    "desi_10_erwartet": 1159,
+    "vereinigt_beobachtet": 21156,
+    "vereinigt_erwartet": 8290,
+    "vereinigt_ueberschuss": 12866,
+    "vereinigt_ueberschuss_anteil": 0.283,
+    "klumpenquellen_in_zone": 4791,
+    "klumpenzentren_naeher_als_180_an_stern": 0.708,
+    "zufallsorte_naeher_als_180_an_stern": 0.428,
+    "grosse_klumpen_20_plus": 45,
+    "grosse_klumpen_naeher_als_180": 0.8,
+    "fehlschaetzungen_in_zone": 6,
+    "fehlschaetzungen_in_zone_erwartet_anteil": 0.161
+  },
+  "bilanz": {
+    "liste": 45455,
+    "gaia_zone": 15592,
+    "nur_desi_stern": 5564,
+    "nur_klumpen": 1588,
+    "unauffaellig": 22711,
+    "spitze_alle": {
+      "in_spitze": 5490,
+      "erwartet_ohne_spitze": 2052,
+      "ueberschuss": 3438
+    },
+    "spitze_in_gaia_zone": {
+      "in_spitze": 2113,
+      "erwartet_ohne_spitze": 604,
+      "ueberschuss": 1509
+    },
+    "spitze_unauffaellig": {
+      "in_spitze": 2602,
+      "erwartet_ohne_spitze": 1164,
+      "ueberschuss": 1438
+    },
+    "mehrdeutig_unauffaellig": 0.402,
+    "mehrdeutig_verdaechtig": 0.235
+  }
+}

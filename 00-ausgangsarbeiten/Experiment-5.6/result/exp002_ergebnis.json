@@ -1,0 +1,105 @@
+{
+  "experiment": "EXP-002",
+  "eingabe": {
+    "datei": "EXP-002-Stichprobe.csv",
+    "bytes": 1751205,
+    "sha256": "3f9a18d57c6e794f9a5b6a89732704ca3b22a1ab24aeb3f477efcc7884c66fdb"
+  },
+  "signal_rausch_schnitt": "entfallen (alle Flussfehler sind 0)",
+  "zeilen_gesamt": 20000,
+  "verworfen_z_ungueltig": 0,
+  "verworfen_ohne_vis_fluss": 0,
+  "phz_flags": {
+    "0": 8871,
+    "10": 6537,
+    "11": 66,
+    "12": 4526
+  },
+  "gruppen": {
+    "alle": {
+      "galaxien": 20000,
+      "median_z": 1.6,
+      "median_mag": 25.44,
+      "anteil_z_groesser_3": {
+        "prozent": 14.72,
+        "fehler": 0.25
+      },
+      "davon_mehrdeutig": {
+        "prozent": 89.51,
+        "fehler": 0.56
+      },
+      "umgekehrt_z_bis_3_intervall_ueber_3": {
+        "prozent": 56.77,
+        "fehler": 0.38
+      }
+    },
+    "hell": {
+      "galaxien": 4529,
+      "median_z": 0.83,
+      "median_mag": 23.74,
+      "anteil_z_groesser_3": {
+        "prozent": 5.3,
+        "fehler": 0.33
+      },
+      "davon_mehrdeutig": {
+        "prozent": 54.58,
+        "fehler": 3.21
+      },
+      "umgekehrt_z_bis_3_intervall_ueber_3": {
+        "prozent": 13.13,
+        "fehler": 0.52
+      }
+    },
+    "schwach": {
+      "galaxien": 15471,
+      "median_z": 1.85,
+      "median_mag": 25.73,
+      "anteil_z_groesser_3": {
+        "prozent": 17.48,
+        "fehler": 0.31
+      },
+      "davon_mehrdeutig": {
+        "prozent": 92.61,
+        "fehler": 0.5
+      },
+      "umgekehrt_z_bis_3_intervall_ueber_3": {
+        "prozent": 71.43,
+        "fehler": 0.4
+      }
+    },
+    "hell_flag0": {
+      "galaxien": 3946,
+      "median_z": 0.81,
+      "median_mag": 23.71,
+      "anteil_z_groesser_3": {
+        "prozent": 5.22,
+        "fehler": 0.35
+      },
+      "davon_mehrdeutig": {
+        "prozent": 52.43,
+        "fehler": 3.48
+      },
+      "umgekehrt_z_bis_3_intervall_ueber_3": {
+        "prozent": 10.99,
+        "fehler": 0.51
+      }
+    },
+    "schwach_flag0": {
+      "galaxien": 4925,
+      "median_z": 1.32,
+      "median_mag": 25.12,
+      "anteil_z_groesser_3": {
+        "prozent": 16.37,
+        "fehler": 0.53
+      },
+      "davon_mehrdeutig": {
+        "prozent": 82.63,
+        "fehler": 1.33
+      },
+      "umgekehrt_z_bis_3_intervall_ueber_3": {
+        "prozent": 44.33,
+        "fehler": 0.77
+      }
+    }
+  }
+}
