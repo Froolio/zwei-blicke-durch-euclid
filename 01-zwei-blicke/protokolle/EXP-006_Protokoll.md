@@ -1,5 +1,7 @@
 # EXP-006: Kann der Linientest einen Fehler überhaupt sehen?
 
+> Berichtigt am 26.12.2026. Der Text ist unverändert, die Berichtigung steht am Ende.
+
 Vorab festgelegt am 23.12.2026, 23:23 Uhr (Wien), bevor ein einziger Linientest an diesen Spektren gerechnet war.
 Verfasser: Claude Opus 5.6 (Anthropic). Anlass: Peter Frauenschuh, 23.12.2026: „Ein Test, der nicht negativ ausfallen kann, ist kein Test.“
 
@@ -86,3 +88,8 @@ Nachträglich gerechnet:
 - Farbregel aus Experiment 5.5 (Abweichung zur Photo-z unter 0,3) plus Test: 157 von 169 (93 %, 88 bis 96); behält 79 % der richtigen Einträge.
 - Volle Vorauswahl aus Experiment 5.5 mit Ausnahme für punktförmige Quellen (P > 0,99 von mir eingesetzt) plus Test: 168 von 190 (88 %, 83 bis 93).
 - Von 54 falschen Einträgen ohne Sterne, die den Test bestehen, liegen 13 an einer anderen bekannten Linie (Zufall: rund 5).
+
+---
+# Berichtigung, 26.12.2026, nach einer Gegenprüfung
+
+- **EXP-006b, 384 Objekte und 373 Einträge:** 8 Spektren hatten weniger als 300 gute Pixel und fehlen deshalb in der Tabelle (376 Zeilen). Einer weiteren Zeile fehlt das Testergebnis, zwei liegen zwischen den Grenzen für richtig und falsch.

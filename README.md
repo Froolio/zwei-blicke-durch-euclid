@@ -21,8 +21,8 @@
 | Ordner | Frage | Antwort in einem Satz |
 |---|---|---|
 | [`00-ausgangsarbeiten`](00-ausgangsarbeiten/README.md) | Womit fing es an? | Mit zwei Versuchen zweier KI-Modelle, die sich danach gegenseitig begutachtet haben. Einiges darin ist überholt. |
-| [`01-zwei-blicke`](01-zwei-blicke/Bericht.md) | Wie sehr darf man den Entfernungen im Euclid-Katalog trauen? | Meist sehr, aber bei den auffälligsten Einträgen nicht: Ein Quasar ist bestätigt, und rund ein Drittel der hellen „sehr fernen“ Galaxien ist verdächtig. |
-| [`02-spitze-z364`](02-spitze-z364/EXP-008_Protokoll.md) | Warum drängen sich in der Vorabversion Q1 so viele Galaxien bei Rotverschiebung 3,64? | Weil im roten Bodenbild Lichtstreifen heller Sterne auf unbeteiligten Galaxien liegen. |
+| [`01-zwei-blicke`](01-zwei-blicke/Bericht.md) | Wie sehr darf man den Entfernungen im Euclid-Katalog trauen? | Denen aus der Farbe meist, denen aus dem Spektrum nur nach strenger Auswahl: Ein Quasar ist bestätigt, und rund ein Drittel der hellen „sehr fernen“ Galaxien ist verdächtig. |
+| [`02-spitze-z364`](02-spitze-z364/EXP-008_Protokoll.md) | Warum drängen sich in der Vorabversion Q1 so viele Galaxien bei Rotverschiebung 3,64? | Weil ihr Rotwert im Bodenbild falsch ist. 46,5 % der schlecht passenden Quellen liegen auf dem Lichtkreuz eines hellen Sterns (durch Zufall wären es 8 %), beim Rest ist die Herkunft nicht einzeln belegt. |
 | [`03-r-band-dr1`](03-r-band-dr1/EXP-009_Protokoll.md) | Steckt dieser Fehler auch im neuen Katalog DR1? | Ja, aber die amtliche Maske der Fachleute entfernt schon rund 86 % der stark betroffenen Galaxien. Im Nordfeld fehlt ihr offenbar ein Streifen in Nord-Süd-Richtung. |
 
 Am leichtesten liest sich der [Bericht](01-zwei-blicke/Bericht.md) (auch als [PDF](01-zwei-blicke/Bericht.pdf)). Die Protokolle sind knapper und technischer. In ihnen stehen die Prüfkriterien, wie sie vor dem jeweiligen Rechenschritt festgelegt wurden, und darunter die Ergebnisse, auch die gescheiterten Vorhersagen.
@@ -34,6 +34,14 @@ Am leichtesten liest sich der [Bericht](01-zwei-blicke/Bericht.md) (auch als [PD
 - Beide Modelle kommen aus derselben Familie. Was das eine übersieht, kann auch dem anderen entgehen.
 - Die Uhrzeiten in den Protokollen sind Angaben des Modells. Sie sind nicht von außen beglaubigt.
 - Für diese Veröffentlichung wurden in Protokollen und Skripten nur Namen, Ablagepfade, Verweise und interne Kennungen angepasst. Die vier Ausgangsarbeiten bekamen je ein Deckblatt. Der Bericht bekam zusätzlich Vorbemerkung, Nachtrag und Danksagung.
+
+## Berichtigungen
+
+**26. Dezember 2026:** Zwei KI-Modelle haben das Paket noch einmal gegengeprüft, soweit sie es lesen und nachrechnen konnten. Die Kernaussage zu DR1 hat das bestätigt. Geändert wurden:
+
+- **Bericht:** Der Verdacht auf verwechselte Kanten ist nicht bestätigt, aber auch nicht widerlegt. Die Entfernungen aus dem Spektrum stimmen ohne Auswahl nur selten. Ergänzt sind die schwächeren Ergebnisse von EXP-007 an neuen Daten und die Einschränkungen zur Ursache der Spitze bei z ≈ 3,64.
+- **Protokolle EXP-006, EXP-008 und EXP-009:** Der alte Text steht unverändert da. Die Berichtigungen sind mit Datum am Ende angehängt.
+- **Deckblatt** der Arbeit „Drei Störquellen“ und diese Seite: an den neuen Stand angepasst.
 
 ## Code
 
@@ -57,8 +65,8 @@ Der Code steht unter der [MIT-Lizenz](LICENSE). Für Texte, Tabellen und Bilder 
 This repository documents a hobby project. **I am a layperson without training in astronomy. Almost all of the work (design, code, figures, text) was done by an AI, Claude Opus 5.5 and 5.6 by Anthropic, under my direction. No expert has reviewed it, and it is not a scientific paper.** Please treat everything here as a pointer to check, not as a result. The documents are in German.
 
 0. **Starting points** (`00-ausgangsarbeiten`): the four original texts, partly outdated. Each has a cover page listing later corrections.
-1. **Two looks through Euclid** (`01-zwei-blicke`): a check of redshifts in the public Euclid catalogues. One quasar (z = 1.732) is confirmed from two hydrogen lines. About a third of the bright sources listed at z > 3 in the Q1 northern field look suspicious, mostly because they sit close to stars. This is an order-of-magnitude estimate.
-2. **The pile-up at z ≈ 3.64** (`02-spitze-z364`): in Q1, bleed trails, diffraction spikes and halos of bright stars in the ground-based CFIS r-band images contaminate unrelated galaxies. The too-bright r flux pushes the photometric redshift to about 3.64. Leaving out the r band removes 98 % of the excess.
+1. **Two looks through Euclid** (`01-zwei-blicke`): a check of redshifts in the public Euclid catalogues. One quasar (z = 1.732) is confirmed from two hydrogen lines. About a third of the bright sources listed at z > 3 in the Q1 northern field look suspicious, mostly because they sit close to stars. This is an order-of-magnitude estimate. Spectroscopic redshifts need strict quality cuts: without them, only 233 of 2,172 catalogue values (11 %) agreed with DESI in our sample.
+2. **The pile-up at z ≈ 3.64** (`02-spitze-z364`): in Q1, the r-band flux of these galaxies in the ground-based CFIS images is too bright, which pushes the photometric redshift to about 3.64. Bleed trails, diffraction spikes and halos of bright stars are one cause: 46.5 % of the badly fitted sources lie on the cross of a bright star (8 % expected by chance). For the rest, the origin is not shown case by case. In our own coarse re-estimate, leaving out the r band removes 98 % of the excess.
 3. **The same error in DR1** (`03-r-band-dr1`): the pile-up is gone, but the r-band error remains in the catalogue. The official effective coverage mask already removes about 86 % of the affected galaxies (r/VIS flux ratio above 2). In the northern field, a north-south rectangle for bleed trails in the r band appears to be missing.
 
 ## Danksagung

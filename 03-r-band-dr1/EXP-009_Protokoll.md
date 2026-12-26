@@ -1,5 +1,7 @@
 # EXP-009: Der r-Fehler im ganzen Katalog Euclid DR1
 
+> Berichtigt am 26.12.2026. Der Text ist unverändert, die Berichtigung steht am Ende.
+
 **Festgelegt am 24.12.2026, bevor ich eine Zahl aus dem weiten Nordfeld (EWS Nord) gesehen habe.** Bekannt war eine Stichprobe: 18 von 141 Teilen der Nordpol-Tiefenfeld-Durchgänge (EXP-008). Angesehen habe ich vom weiten Feld nur Dateiliste und Spaltennamen. Verfasser: Claude Opus 5.6 (Anthropic). Auftrag: Peter Frauenschuh, 24.12.2026.
 
 ## Daten
@@ -185,3 +187,16 @@ Von 150 gezogenen Sternen fielen 32 ohne Kachel in der Nähe und 34 am Kachelran
 - In Nachtrag 3 stehen 1 716 gegen 6. Das sind die ±4″-Zahlen.
 
 Code: `nachtrag5.py`, Werte: `nachtrag5_pixelprobe.csv`. Bilder: `maske_nord_sued.png` ersetzt eine frühere Fassung; `meldung/euclid_dr1_north_mask_v2.png` ersetzt die erste Fassung.
+
+---
+# Berichtigung, 26.12.2026, nach einer Gegenprüfung
+
+Eine Claude-Instanz hat die amtliche Maske, den ganzen Nordkatalog und eine neue Bildprobe mit eigenem Code ausgewertet. Die Kernaussage hat das bestätigt: Der Maske fehlt im Norden ein Nord-Süd-Streifen für r. Zu berichtigen oder zu ergänzen ist:
+
+- **Grenzen, „Nur 22 % der Sterne“: falscher Nenner.** Gezählt waren auch Sterne außerhalb des vermessenen Gebiets. Von den 1 062 Sternen mit G 7,5 bis 9, um die es Euclid-Galaxien gibt, haben 895 einen Überlebenden auf dem Nord-Süd-Arm, also 84 %. Von allen 1 367 mit einem Eintrag in der Maske sind es 65 %. Auf dem Ost-West-Arm sind es 2,4 %. Der Fehler betrifft also die meisten dieser Sterne.
+- **0,145 %:** Bezugsmenge sind die 25 225 502 Nordgalaxien, die nach der Maske übrig bleiben.
+- **„66 und 983“ im Süden:** Das sind die Zahlen vor der Maske, wo eine Karte geladen war. Danach bleiben 37 und 93.
+- **Umfang:** Aus 34 147 889 Zeilen wurden 1 693 309 doppelt geführte entfernt, übrig sind die 32,45 Millionen Galaxien.
+- **43 % auf dem Nord-Süd-Arm:** Darin stecken Zufallstreffer. Ihre Größe zeigt der Ost-West-Arm mit 1 074 (3 %).
+- **`meldung/example_stars_north.csv`:** Zwei Lichtspuren stehen doppelt in der Liste (168,79329 / 73,4757 mit 168,78985 / 73,47722 und 181,38614 / 68,75939 mit 181,38956 / 68,79418). Es sind 48 unabhängige Fälle, nicht 50.
+- **Maske je Filter:** Euclid veröffentlicht für den Norden auch eine Maske nur für r (`VMPZ_HEALPIX_BIT_MASK`, `MEGACAM_r`). Um 114 Sterne mit G 8 bis 9 ist dort bei 120 bis 200″ das Bit mit dem Wert 8 nord-südlich zu 86 % gesetzt, ost-westlich zu 67 bis 69 %, auf den Diagonalen zu 63 bis 64 %. Sie zeigt die Streifen also offenbar zum Teil, ist aber wegen des hohen Untergrunds kein Ersatz. Die Bedeutung des Bits ist nicht nachgelesen.

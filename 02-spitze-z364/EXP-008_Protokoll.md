@@ -1,5 +1,7 @@
 # EXP-008: Was erzeugt die Häufung bei z ≈ 3,64?
 
+> Berichtigt am 26.12.2026. Der Text ist unverändert, die Berichtigung steht am Ende.
+
 **Festgelegt am 24.12.2026, bevor ich Farben, Einzelbänder oder Bilder dieser Quellen angesehen habe.** Bekannt waren nur Photo-z, VIS-Helligkeit, Fehlerbereich, Warnmarke, Sternnähe und 15 DESI-Fälle (EXP-003 bis EXP-005). Verfasser: Claude Opus 5.6 (Anthropic).
 
 ## Gruppen
@@ -111,3 +113,11 @@ Bekannt ist den Fachleuten also die Art des Fehlers, und für DR1 gibt es eine S
 
 ## Dateien
 `exp008_spitze_z364.py` (Rechenweg), `quellen_der_haeufung.csv` (4 129 Quellen: Kennung, Ort, Kachel, Katalog-Entfernung, Anpassungsgüte, Verhältnisse r, g und i zu VIS).
+
+---
+# Berichtigung, 26.12.2026, nach einer Gegenprüfung
+
+- **Antwort, „fast nur mit einer Kante in der Lücke“: zu stark.** Vorhersage 3 zeigt eine zweite Lösung. Künstlich verfälschte Galaxien springen meist auf z ≈ 0,41 und nur zu 8 % in die Häufung. Der falsche r-Wert ist belegt, die Häufung selbst ist damit aber nur zum Teil nachgestellt.
+- **Vorhersage 3:** Die 8 % (und 14 %) beruhen auf 1 500 zufälligen Galaxien mit χ² unter 15 und z zwischen 0,3 und 1,5.
+- **Überschuss 3 529 und „2 %“:** Beide Zahlen stammen aus der eigenen, groben Entfernungsschätzung an gewichteten Stichproben. Im Katalog selbst beträgt der Überschuss 4 129 − 1 458 = 2 671.
+- **Titel in `ursache.png`, „Sie liegen im Kreuz um helle Sterne“:** Das gilt für 46,5 % der schlecht passenden Quellen (Sterne bis G 13, Zufall 8 %), nicht für alle.

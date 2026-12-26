@@ -6,7 +6,7 @@ Dezember 2026 · Peter „Fruli“ Frauenschuh mit Claude Opus 5.6 (Anthropic)
 
 ## Zusammenfassung
 
-Zwei unterschiedliche Claude-Modelle (Opus 5.5 und 5.6) haben unter Anleitung von Peter Frauenschuh jeweils eigene Experimente entworfen und ausgeführt. Diese wurden danach im Kreuzverhör vom jeweils anderen Modell begutachtet und wiederholt. Geprüft wurden dabei Entfernungsangaben aus dem öffentlichen Katalog des Weltraumteleskops Euclid. Das Ergebnis ist ein klares Bild: Der Katalog ist eine sehr gute Landkarte, aber manche eingezeichnete Stadt ist ein Fettfleck.
+Zwei unterschiedliche Claude-Modelle (Opus 5.5 und 5.6) haben unter Anleitung von Peter Frauenschuh jeweils eigene Experimente entworfen und ausgeführt. Diese wurden danach im Kreuzverhör vom jeweils anderen Modell begutachtet und wiederholt. Geprüft wurden dabei Entfernungsangaben aus dem öffentlichen Katalog des Weltraumteleskops Euclid. Das Ergebnis: Die Entfernungen aus der Farbe sind meist eine gute Landkarte, auch wenn manche eingezeichnete Stadt ein Fettfleck ist. Die Entfernungen aus dem Spektrum sind es ohne strenge Auswahl nicht. In unserer Stichprobe stimmten von 2 172 Einträgen mit bekannter Entfernung 233, also 11 %.
 
 - **Ein Quasar ist bestätigt.** Das Licht von K4 war 10,0 Milliarden Jahre unterwegs. Fünf ähnlich vielversprechende Einträge blieben ohne Beleg.
 - **Rund ein Drittel der hellen „sehr fernen“ Galaxien ist verdächtig.** Die meisten davon stehen auffällig nahe bei Sternen unserer eigenen Milchstraße und sind vermutlich deren Streulicht. Die Warnmarke des Katalogs hilft gegen dichte Klumpen, gegen die Ringe um Sterne kaum.
@@ -108,7 +108,7 @@ Bei vier von sechs Kandidaten hätte der Test also auch eine echte Linie überse
 
 Experiment 5.6 nahm sich die Quellen vor, die der Katalog in die Jugend des Universums setzt: 45 455 Stück mit z > 3, heller als Größenklasse 24. Schon das Euclid-Team selbst schreibt, dass es davon zu viele gibt ([Tucci und andere 2025](https://arxiv.org/abs/2503.15306)).
 
-**Der Verdacht war falsch, und das ist ein Ergebnis.** Vermutet war eine Verwechslung: Nahe Galaxien haben in ihrem Licht eine Stufe, die der Stufe ferner Galaxien ähnelt. Der Vergleich mit DESI sprach dagegen. Von 41 907 Galaxien mit sicher bekannter Entfernung landeten nur 15 fälschlich bei z > 3, und nur 3 davon passten zum vermuteten Muster.
+**Der Verdacht hat sich nicht bestätigt, widerlegt ist er damit nicht.** Vermutet war eine Verwechslung: Nahe Galaxien haben in ihrem Licht eine Stufe, die der Stufe ferner Galaxien ähnelt. Der Vergleich mit DESI sprach dagegen. Von 41 907 Galaxien mit sicher bekannter Entfernung landeten nur 15 fälschlich bei z > 3, und nur 3 davon passten zum vermuteten Muster. Fünfzehn Fälle sind aber zu wenige für ein Urteil über Muster, und schwache Galaxien, bei denen das Euclid-Team genau diese Verwechslung findet, erreicht DESI kaum.
 
 **Der Hauptverdächtige ist Sternenlicht.** Drei bis vier Bogensekunden neben einem Stern stehen 26-mal so viele „ferne Galaxien“ wie an einer zufälligen Stelle. Neben Galaxien gibt es diese Häufung nicht. Das ist wie Mücken um eine Laterne, nur dass die Mücken hier wohl aus Streulicht bestehen und einen Katalogeintrag haben. Gemessen ist die Nähe zum Stern. Dass Streulicht dahintersteckt, ist die naheliegende Erklärung, aber noch nicht an den Bildern geprüft.
 
@@ -130,7 +130,7 @@ Der Katalog trägt eine Warnmarke für vermutliche Scheinquellen (`spurious_flag
 | dichte Klumpen (Quellen darin) | 695 (6 445) | 100 (639) |
 | Spitze bei z ≈ 3,64 (erwartet) | 5 490 (2 050) | 4 129 (1 460) |
 
-Die Warnmarke räumt die Klumpen fast vollständig weg. Gegen die Ringe um Sterne und gegen die Spitze hilft sie kaum, obwohl sie mehr als ein Drittel der Liste kostet. Von den verdächtigen Quellen trugen 47 % eine Warnung, von den unauffälligen 28 %. Der Satz im Gutachten, die Störungen kämen ohne Warnung daher, war also zu stark. Der Satz „Die Warnung genügt“ wäre es auch.
+Die Warnmarke räumt die Klumpen fast vollständig weg. Gegen die Ringe um Sterne und gegen die Spitze hilft sie kaum, obwohl sie mehr als ein Drittel der Liste kostet. Von den Quellen in auffälliger Lage (der Hälfte der Liste, darunter auch zufällige Nachbarn) trugen 47 % eine Warnung, von den übrigen 28 %. Der Satz im Gutachten, die Störungen kämen ohne Warnung daher, war also zu stark. Der Satz „Die Warnung genügt“ wäre es auch.
 
 Woher die Spitze bei z ≈ 3,64 kommt, wussten wir beim Schreiben nicht (inzwischen geklärt, siehe [Nachtrag](#nachtrag-die-spitze-ist-geklärt)). Einer echten Ansammlung von Galaxien sieht sie nicht ähnlich: 7 der 15 nachweislich falschen DESI-Fälle liegen genau dort.
 
@@ -205,12 +205,12 @@ In beiden Experimenten war der Störenfried wohl derselbe, nämlich Licht, das n
 | Sehr starkes Katalogsignal ist ein Warnzeichen (Experiment 5.5) | als allgemeine Regel nicht bestätigt; es entwertet aber den bestandenen Test |
 | K15 als nächster Kandidat (Gutachten 5.6) | Artefakt |
 | 121,6 Nanometer als „Lyman-Kante“ (Experiment 5.6) | das ist die Linie Lyman-α |
-| Verdächtige Quellen tragen keine Warnung (Gutachten 5.5) | 47 % tragen eine |
+| Verdächtige Quellen tragen keine Warnung (Gutachten 5.5) | von den Quellen in auffälliger Lage tragen 47 % eine |
 
 ### Grenzen
 
 - Die Quoten gelten für Galaxien, die DESI messen konnte, also eher helle mit deutlichen Linien. Auf den ganzen Katalog darf man sie nicht übertragen.
-- Das Euclid-Team empfiehlt selbst eine strengere Auswahl, als wir sie hier verwenden ([Le Brun und andere 2025](https://arxiv.org/abs/2503.15308)). In einer Nachprobe mit 352 so ausgewählten Einträgen (EXP-007) stimmten schon ohne Linientest 76 %, mit ihm 89 %. Drei der vier vorab gesetzten Kriterien bestand er. Er warf aber 10,5 % der richtigen Einträge hinaus (Bereich 7 bis 15) und verfehlte damit knapp die Grenze von 10 %. Ob er auch Fachleuten nützt, ist damit weder gezeigt noch widerlegt.
+- Das Euclid-Team empfiehlt selbst eine strengere Auswahl, als wir sie hier verwenden ([Le Brun und andere 2025](https://arxiv.org/abs/2503.15308)). In einer Nachprobe mit 352 so ausgewählten Einträgen (EXP-007) stimmten schon ohne Linientest 76 %, mit ihm 89 %. Drei der vier vorab gesetzten Kriterien bestand er. Er warf aber 10,5 % der richtigen Einträge hinaus (Bereich 7 bis 15) und verfehlte damit knapp die Grenze von 10 %. 204 der 352 Einträge kannte der Test allerdings schon. Bei den 148 neuen warf er 22 % der richtigen hinaus und war nicht besser als eine strengere Schwelle im Katalog. Ob er auch Fachleuten nützt, ist damit weder gezeigt noch widerlegt.
 - Der Linientest wurde an der Vorabversion Q1 geprüft, die sechs Kandidaten stammen aus der neueren Version DR1. Die Verarbeitung wurde dazwischen geändert.
 - Jedes Experiment betrachtet nur eine Himmelsgegend.
 - Erst nach Sicht der Daten entstanden: die Ringe um Sterne, die Klumpen, die Spitze bei z ≈ 3,64, die Erklärung zu Frage 4, die Bildvergleiche zu K4 und der Entschluss, die Farbregel nachzurechnen. Nur die Antworten auf die Fragen 6 und 7 sind an frischen Daten bestätigt.
@@ -222,9 +222,9 @@ Woher kommt die Spitze bei z ≈ 3,64? Hält die Farbregel an DR1? Und wie viele
 
 ### Nachtrag: Die Spitze ist geklärt
 
-*24. Dezember 2026, nach Abschluss des Berichts.*
+*24. Dezember 2026, nach Abschluss des Berichts. Ergänzt am 26. Dezember 2026.*
 
-Die Häufung bei z ≈ 3,64 ist ein Messfehler in einem einzigen Bild, dem roten Bodenbild von Hawaii. Dort liegen Lichtkreuze und Überlaufspalten heller Sterne über unbeteiligten Galaxien. Deren Rotwert wird zu hell, und die Entfernungsrechnung macht daraus z ≈ 3,64. Lässt man das rote Bild weg, bleiben 2 % des Überschusses. Der ganze Weg steht im Protokoll [EXP-008](../02-spitze-z364/EXP-008_Protokoll.md).
+Die Häufung bei z ≈ 3,64 ist ein Messfehler in einem einzigen Bild, dem roten Bodenbild von Hawaii. Dort liegen Lichtkreuze und Überlaufspalten heller Sterne über unbeteiligten Galaxien. Deren Rotwert wird zu hell, und die Entfernungsrechnung macht daraus z ≈ 3,64. Von den schlecht passenden Quellen der Häufung liegen 46,5 % auf dem Lichtkreuz eines hellen Sterns, durch Zufall wären es 8 %. Beim Rest ist der falsche Rotwert belegt, seine Herkunft aber nicht einzeln. Lässt man das rote Bild weg, bleiben nach unserer eigenen, groben Nachrechnung 2 % des Überschusses. Der ganze Weg steht im Protokoll [EXP-008](../02-spitze-z364/EXP-008_Protokoll.md).
 
 ![Dieselben drei Himmelsstellen in vier Filtern, der helle Streifen auf der Galaxie im Kreis liegt nur im r-Bild](../02-spitze-z364/aufnahmen.png)
 
