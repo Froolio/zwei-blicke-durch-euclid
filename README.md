@@ -43,11 +43,14 @@ Am leichtesten liest sich der [Bericht](01-zwei-blicke/Bericht.md) (auch als [PD
 - **Protokolle EXP-006, EXP-008 und EXP-009:** Der alte Text steht unverändert da. Die Berichtigungen sind mit Datum am Ende angehängt.
 - **Deckblatt** der Arbeit „Drei Störquellen“ und diese Seite: an den neuen Stand angepasst.
 
+**27. Dezember 2026:** Im Protokoll von EXP-009 waren drei Angaben zum Umfang zu hoch, weil die Dateiliste eine Randkopie des Katalogs enthielt. Die Ergebnisse ändern sich dadurch nicht. Die richtigen Zahlen stehen am Ende des Protokolls.
+
 ## Code
 
 Die Skripte sind Mitschriften der Rechenschritte in ihrer Reihenfolge, keine fertigen Programme. Sie laden die Daten aus den öffentlichen Archivspiegeln bei Amazon S3. Wer sie neu starten will, muss Folgendes wissen:
 
 - Sie erwarten einen Arbeitsordner in der Umgebungsvariable `CS_WORKDIR`.
+- Die Dateiliste in EXP-009 enthält neben dem Katalog auch dessen Randkopie (Ordner `…_margin_10arcsec`). Wer Zeilen zählt, muss sie weglassen.
 - Einige lesen Dateien der ersten beiden Versuche aus einem Ordner `eingaben/`. Diese Dateien sind Auszüge aus den Archiven und liegen nicht bei. Die Abfragen dazu stehen in den Protokollen in [`00-ausgangsarbeiten`](00-ausgangsarbeiten).
 - Ein Teil der Abbildungen nutzt eine Stilvorlage aus dem Programm Claude Science, die hier fehlt.
 - Einzelne abgebrochene Rechenschritte sind im Mitschnitt ausgelassen und an der Stelle vermerkt.

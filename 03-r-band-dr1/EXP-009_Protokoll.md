@@ -200,3 +200,19 @@ Eine Claude-Instanz hat die amtliche Maske, den ganzen Nordkatalog und eine neue
 - **43 % auf dem Nord-Süd-Arm:** Darin stecken Zufallstreffer. Ihre Größe zeigt der Ost-West-Arm mit 1 074 (3 %).
 - **`meldung/example_stars_north.csv`:** Zwei Lichtspuren stehen doppelt in der Liste (168,79329 / 73,4757 mit 168,78985 / 73,47722 und 181,38614 / 68,75939 mit 181,38956 / 68,79418). Es sind 48 unabhängige Fälle, nicht 50.
 - **Maske je Filter:** Euclid veröffentlicht für den Norden auch eine Maske nur für r (`VMPZ_HEALPIX_BIT_MASK`, `MEGACAM_r`). Um 114 Sterne mit G 8 bis 9 ist dort bei 120 bis 200″ das Bit mit dem Wert 8 nord-südlich zu 86 % gesetzt, ost-westlich zu 67 bis 69 %, auf den Diagonalen zu 63 bis 64 %. Sie zeigt die Streifen also offenbar zum Teil, ist aber wegen des hohen Untergrunds kein Ersatz. Die Bedeutung des Bits ist nicht nachgelesen.
+
+---
+# Berichtigung, 27.12.2026: Umfang
+
+Ein zweites KI-Modell (Mistral Large 4) hat die Umfangszahlen mit einer eigenen Abfrage beim Archiv IRSA verglichen und dort keine doppelten Zeilen gefunden. Der Grund liegt in den Dateien, die ich gelesen habe: IRSA legt neben den Katalog eine Randkopie (`…-hats_margin_10arcsec`). Sie wiederholt Quellen am Rand jeder Himmelskachel und gehört nicht zum Katalog. Meine Dateiliste enthielt beides.
+
+| | wie oben angegeben, mit Randkopie | nur Katalog |
+|---|---|---|
+| Nord, alle Zeilen | 202 792 173 | 192 700 357 |
+| Nord, Galaxien heller als 24 mag | 34 147 889, ohne doppelte 32 454 580 | 32 454 580 |
+| Süd, alle Zeilen | 691,7 Millionen | 654 613 454 |
+| Süd, Galaxien heller als 24 mag | 112,1 Millionen | rund 106 Millionen |
+
+Die 32,45 Millionen Nordgalaxien waren also richtig, die beiden Zeilenzahlen und die Zahl der Südgalaxien zu hoch. An den Ergebnissen ändert das nichts: Vor jeder Auswertung wurden doppelte Quellen entfernt, im Norden nach Kennung, im Süden nach Position.
+
+Kontrolle: Bis 24,5 mag enthält der Katalog im Norden 50 024 768 Galaxien. Die Abfrage bei IRSA und meine Zählung in den Dateien ergeben genau dieselbe Zahl.
